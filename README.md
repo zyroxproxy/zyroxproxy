@@ -1,16 +1,17 @@
-## Hi there 👋
+# Zyrox Proxy
 
-<!--
-**zyroxproxy/zyroxproxy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Residential proxies that never blink.
 
-Here are some ideas to get you started:
+🌍 70M+ residential IPs
+🌎 180+ countries
+⚡ Rotating & Sticky Sessions
+💳 Pay-as-you-go bandwidth
+🔐 Ethically sourced residential network
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Get Started
+
+🌐 https://zyroxproxy.com
+
+## Contact
+
+support@zyroxproxy.com
